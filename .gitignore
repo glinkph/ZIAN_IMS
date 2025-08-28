@@ -1,0 +1,4 @@
+# Ignore dependencies and env secrets
+node_modules/
+.env
+coverage/
